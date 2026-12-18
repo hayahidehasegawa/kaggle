@@ -1,0 +1,18 @@
+[project]
+name = "novartis-breastcancer"
+version = "0.1.0"
+description = "Local Python environment for tabular survival analysis"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "ipykernel>=6.29,<8",
+    "lifelines>=0.30,<0.31",
+    "matplotlib>=3.9,<4",
+    "numpy>=2.0,<2.4",
+    "pandas>=2.2,<3",
+    "scikit-learn>=1.6,<1.9",
+    "scipy>=1.14,<1.18",
+    "seaborn>=0.13,<0.14",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,10 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv",
+  "python.terminal.activateEnvironment": true,
+  "search.exclude": {
+    "**/.venv": true,
+    "**/work/data": true,
+    "**/work/outputs": true,
+    "**/work/submissions": true
+  }
+}
